@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:text="紙本加班表辨識（v1.4 測試）" android:textSize="24sp" android:textStyle="bold"
+    android:textColor="@color/green_primary"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="8dp" android:text="請把紙張拍正、避免陰影。辨識後一定要人工核對，尤其手寫製令與備註。"
+    android:textSize="16sp"/>
+  <Button android:id="@+id/cameraButton" android:layout_width="match_parent" android:layout_height="58dp"
+    android:layout_marginTop="18dp" android:text="開相機拍照" android:textAllCaps="false"/>
+  <Button android:id="@+id/galleryButton" android:layout_width="match_parent" android:layout_height="58dp"
+    android:layout_marginTop="10dp" android:text="從相簿選照片" android:textAllCaps="false"/>
+  <TextView android:id="@+id/ocrStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="18dp" android:text="尚未辨識" android:textSize="16sp"/>
+  <EditText android:id="@+id/ocrText" android:layout_width="match_parent" android:layout_height="360dp"
+    android:layout_marginTop="10dp" android:gravity="top|start" android:hint="OCR 文字會出現在這裡，可人工修正"
+    android:inputType="textMultiLine" android:textSize="15sp"/>
+  <Button android:id="@+id/saveTextButton" android:layout_width="match_parent" android:layout_height="58dp"
+    android:layout_marginTop="12dp" android:text="保存辨識文字到 EasyFlow 日期資料夾" android:textAllCaps="false"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:text="注意：第一版先保存『可人工核對的 OCR 文字』，不會未經確認就混入正式加班 Excel，避免手寫誤判造成薪資資料錯誤。"
+    android:textSize="14sp"/>
+ </LinearLayout>
+</ScrollView>
